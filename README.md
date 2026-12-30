@@ -88,3 +88,4 @@ These secrets will be used by GitHub Actions:
 Trigger the action for your first deploy, and you should be good to
 go. Your site should now be live on
 `strava-heatmap-proxy.YOUR-NAMESPACE.workers.dev`.
+
